@@ -19,7 +19,7 @@ ollama pull qwen3-vl:4b-thinking
 npm start
 ```
 
-Open <http://127.0.0.1:4173>. Keep Ollama and the M8 server running while you use the app.
+Open <http://127.0.0.1:4174>. Keep Ollama and the M8 server running while you use the app.
 
 ## How marking works
 
