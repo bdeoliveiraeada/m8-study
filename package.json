@@ -1,0 +1,8 @@
+{
+  "name": "m8-study-prototype",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs"
+  }
+}
