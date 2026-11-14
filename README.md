@@ -6,7 +6,7 @@ M8 Study is an academic prototype for adaptive practice across subjects. It grou
 
 1. Install [Node.js 20 or newer](https://nodejs.org/) and [Ollama](https://ollama.com/download).
 2. Double-click **Start M8 Study.command** in Finder. On first run it downloads the local vision model `qwen3-vl:4b-thinking` (about 3.3 GB) and starts M8 Study.
-3. Keep the Terminal window open and visit the local address printed there, usually <http://127.0.0.1:4173>.
+3. Keep the Terminal window open and visit the local address printed there, usually <http://127.0.0.1:4174>.
 
 If macOS blocks the launcher, control-click it in Finder and choose **Open**.
 
