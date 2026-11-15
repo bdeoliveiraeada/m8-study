@@ -1,6 +1,6 @@
-# M8 Study
+# Study M8
 
-M8 Study is an academic prototype for adaptive practice across subjects. It groups exercises by topic, estimates a practice difficulty from recent answers, tracks strengths and areas to review, and lets students add notes or challenge a mark.
+Study M8 is an academic prototype for adaptive practice across subjects. It groups exercises by topic, estimates a practice difficulty from recent answers, tracks strengths and areas to review, and lets students add notes or challenge a mark.
 
 ## Run on macOS
 
