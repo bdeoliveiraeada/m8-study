@@ -8,6 +8,8 @@ Study M8 is an academic prototype for adaptive practice across subjects. It grou
 2. Double-click **Start M8 Study.command** in Finder. On first run it downloads the local vision model `qwen3-vl:4b-thinking` (about 3.3 GB) and starts M8 Study.
 3. Keep the Terminal window open and visit the local address printed there, usually <http://127.0.0.1:4174>.
 
+For a temporary teacher demo link, first start M8 as above, then double-click **Share M8 Study with EADA.command**. It creates an email-restricted link while the app is running. See [AUTH_AND_PUBLISHING.md](AUTH_AND_PUBLISHING.md) for setup and limitations.
+
 If macOS blocks the launcher, control-click it in Finder and choose **Open**.
 
 ## Run from a terminal
@@ -25,7 +27,9 @@ Open <http://127.0.0.1:4174>. Keep Ollama and the M8 server running while you us
 
 The local Node server sends the exercise image, the solution image when available, and the student's answer to Ollama on the same computer. No OpenAI API key or API credits are needed. The model can make mistakes; students can check the worked solution, challenge a result, and keep a note. Corrections update the student's progress record but do not retrain the model.
 
-Progress and notes are stored in the browser's local storage. The prototype has no login or shared student accounts. Each group member runs the app and local model on their own computer.
+Progress and notes are saved locally. EADA email-link login and per-student cloud sync are wired to the group's Supabase project, but require the SQL migration, the Before User Created Auth hook, and the public anon/publishable key in `supabase-config.js` before they can be used. AI marking still uses Ollama on the same computer.
+
+See [AUTH_AND_PUBLISHING.md](AUTH_AND_PUBLISHING.md) for the account setup and publishing limitations.
 
 ## Project materials
 

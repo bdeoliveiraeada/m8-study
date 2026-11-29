@@ -16,7 +16,7 @@
   };
   const levels = ["Easy", "Medium", "Hard", "Advanced"];
   // Pass a different subject when adding another course to the shared study bank.
-  function addCourse(topicId, topic, items, keys = {}, subject = "Mathematics") {
+  function addCourse(topicId, topic, items, keys = {}, subject = "Business and Economics Calculus") {
     for (const [num, title, page, difficulty] of items) {
       const key = keys[num];
       bank.push({
@@ -35,7 +35,7 @@
       });
     }
   }
-  function addPaper(paperId, paperTitle, file, items, subject = "Mathematics") {
+  function addPaper(paperId, paperTitle, file, items, subject = "Business and Economics Calculus") {
     for (const [num, title, page, topicId, topic, difficulty] of items) {
       bank.push({
         id: `${paperId}-ex-${num}`,
@@ -161,5 +161,5 @@
     ["differentiation","Differentiation rules","Chapter 2"],["economic_calculus","Economic applications of differentiation","Chapter 2"],
     ["exponentials","Exponential and logarithmic functions","Chapter 3"],["optimization","Optimization","Chapter 4"],
     ["integration","Integration","Chapter 5"]
-  ].map(([id,name,chapter,subject="Mathematics"]) => ({id,name,chapter,subject}));
+  ].map(([id,name,chapter,subject="Business and Economics Calculus"]) => ({id,name,chapter,subject}));
 })();
